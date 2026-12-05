@@ -1,0 +1,5 @@
+.env
+warnings.json
+warnings.json.tmp
+__pycache__/
+.venv/
